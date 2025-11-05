@@ -19,8 +19,8 @@ class MainApp extends StatelessWidget {
               const Text('Welcome to Flutter Siga Diarra'),
               
               Container(
-                margin: const EdgeInsets.all(20),
-                padding: const EdgeInsets.all(16),
+                margin: const EdgeInsets.all(22),
+                padding: const EdgeInsets.all(18),
                 decoration: BoxDecoration(
                   color: const Color.fromARGB(255, 138, 11, 11),
                   borderRadius: BorderRadius.circular(12),
@@ -35,7 +35,7 @@ class MainApp extends StatelessWidget {
               ),
 
               Stack(
-                alignment: Alignment.topRight,
+                alignment: Alignment.center,
                 children: [
                   Container(
                     width: 200,
@@ -57,7 +57,7 @@ class MainApp extends StatelessWidget {
 
               
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceAround,
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: const [
                   Icon(Icons.home, color: Colors.blueAccent, size: 40),
@@ -71,7 +71,7 @@ class MainApp extends StatelessWidget {
                     Text('Titre principal', style: TextStyle(fontSize: 26,)),
                     SizedBox(height: 12),
                     Text('Sous-titre ou description'),
-                    Icon(Icons.thumb_up, color: Colors.green, size: 30),
+                    Icon(Icons.thumb_up, color: Colors.green, size: 40),
                   ],
 
                 ), 
