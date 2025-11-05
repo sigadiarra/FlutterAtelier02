@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 void main() {
@@ -51,6 +50,31 @@ class MainApp extends StatelessWidget {
                       fontWeight: FontWeight.bold,
                     ),
                   ),
+                ],
+              ),
+
+            
+
+              
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: const [
+                  Icon(Icons.home, color: Colors.blueAccent, size: 40),
+                  Icon(Icons.star, color: Colors.green, size: 40),
+                  Icon(Icons.settings, color: Colors.red, size: 40),
+                  Icon(Icons.person, color: Colors.purple, size: 40),
+                Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: [
+                    Text('Titre principal', style: TextStyle(fontSize: 26,)),
+                    SizedBox(height: 12),
+                    Text('Sous-titre ou description'),
+                    Icon(Icons.thumb_up, color: Colors.green, size: 30),
+                  ],
+
+                ), 
                 ],
               ),
             ],
